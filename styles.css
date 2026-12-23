@@ -1398,32 +1398,38 @@ html[data-theme="dark"] .logo-pill-dark {
 /* Subtle footer affiliation logo strip */
 .brand-strip {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 18px 28px;
-  padding: 26px 0 4px;
+  justify-content: center;
+  gap: 20px 36px;
+  padding: 38px 0 8px;
 }
 
 .brand-strip a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   text-decoration: none;
-  opacity: 0.86;
-  transition: opacity 160ms ease;
+  opacity: 0.9;
+  transition: opacity 160ms ease, transform 160ms ease;
+  flex-shrink: 1;
+  min-width: 0;
 }
 
 .brand-strip a:hover {
   opacity: 1;
+  transform: translateY(-1px);
 }
 
 .brand-strip img {
-  height: 24px;
+  height: 35px;
   width: auto;
+  max-width: 100%;
   object-fit: contain;
 }
 
 .brand-strip img.brand-strip__sir {
-  height: 26px;
+  height: 39px;
 }
 
 /* ==========================================================================
@@ -1577,6 +1583,19 @@ html[data-theme="dark"] .logo-pill-dark {
 
   .top-nav.is-open {
     display: flex;
+  }
+
+  .brand-strip {
+    flex-wrap: wrap;
+    gap: 18px 24px;
+  }
+
+  .brand-strip img {
+    height: 28px;
+  }
+
+  .brand-strip img.brand-strip__sir {
+    height: 31px;
   }
 
   .hero {
