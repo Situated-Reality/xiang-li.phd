@@ -240,15 +240,23 @@ a.hl-teal {
 }
 
 .brand__en {
-  font-size: 17px;
+  font-size: 16.5px;
   font-weight: 650;
   letter-spacing: -0.02em;
 }
 
+.brand__sep {
+  font-size: 14.5px;
+  font-weight: 300;
+  color: var(--faint);
+  user-select: none;
+}
+
 .brand__zh {
-  font-size: 13.5px;
-  font-weight: 400;
+  font-size: 15.5px;
+  font-weight: 500;
   color: var(--muted);
+  letter-spacing: 0.02em;
 }
 
 .brand:hover {
