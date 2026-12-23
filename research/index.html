@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light dark">
+  <title>Research — Xiang Li (李想)</title>
+  <meta name="description" content="Research directions and selected publications of Dr. Xiang Li at The University of Hong Kong (SiR@HKU).">
+  <link rel="canonical" href="https://www.xiang-li.phd/research/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>(()=>{let s=null;try{s=localStorage.getItem('xl-theme')}catch(e){}const t=(s==='dark'||s==='light')?s:'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==='dark'?'#0c141c':'#ffffff';})();</script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <canvas id="spatial-lines" aria-hidden="true"></canvas>
+
+  <div class="site-layer">
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Xiang Li home">
+          <span class="brand__en">Xiang Li</span>
+          <span class="brand__zh">李想</span>
+        </a>
+
+        <div class="header-right">
+          <nav class="top-nav" data-top-nav aria-label="Primary">
+            <a href="/">About</a>
+            <a href="/research/" aria-current="page">Research</a>
+            <a href="/experience/">Experience</a>
+            <a href="/service/">Service</a>
+            <a href="/readings/">Readings</a>
+            <a class="nav-lab" href="https://www.situated-reality.org/" target="_blank" rel="noreferrer"><img class="sir-nav-icon" src="/assets/logos/favicon-mark.png" alt="" aria-hidden="true"><span><span class="sir-mark">S<span class="sir-i">i</span>R</span>@HKU ↗</span></a>
+          </nav>
+
+          <div class="header-actions">
+            <button type="button" class="quiet-btn" data-theme-toggle aria-label="Switch color theme" title="Dark mode">☾</button>
+            <button type="button" class="quiet-btn nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Open navigation">☰</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" id="content">
+      <section class="page-intro">
+        <p class="page-intro__eyebrow">Research</p>
+        <h1>Selected works &amp; research directions.</h1>
+        <p>My research explores HCI, Extended Reality, and AI—designing situated, multimodal, and resilient interactive systems across collaborative XR, assistive technologies, exergames, education, healthcare, and the future of work.</p>
+      </section>
+
+      <section class="content-section">
+        <div class="section-bar">
+          <h2>Research Pillars</h2>
+          <span class="section-bar__aside"><a href="https://www.situated-reality.org/research.html" target="_blank" rel="noreferrer">Full lab agenda at <span class="sir-mark">S<span class="sir-i">i</span>R</span>@HKU ↗</a></span>
+        </div>
+
+        <figure class="venn-figure">
+          <svg class="venn-svg" viewBox="0 0 760 500" role="img" aria-label="Venn diagram of three connected research pillars: Human Augmentation, Situational Spatial Intelligence, and Everyday and Deployable XR, mapped to published venues.">
+            <!-- 3 Intersecting Architectural Circles -->
+            <circle class="venn-circle venn-circle--aug" cx="380" cy="182" r="168" />
+            <circle class="venn-circle venn-circle--int" cx="256" cy="318" r="166" />
+            <circle class="venn-circle venn-circle--xr" cx="504" cy="318" r="166" />
+
+            <!-- Top Solo: Human Augmentation -->
+            <text class="venn-title venn-title--aug" x="380" y="76" text-anchor="middle">Human Augmentation</text>
+            <text class="venn-sub" x="380" y="96" text-anchor="middle">Embodied AI · Telexistence · Wearables</text>
+            <text class="venn-venues" x="380" y="122" text-anchor="middle">[UIST ’26, CHI ’26, TOCHI ’23]</text>
+            <text class="venn-venues" x="380" y="139" text-anchor="middle">[CHI PLAY ’23, CHI ’21]</text>
+
+            <!-- Bottom-Left Solo: Situational Spatial Intelligence -->
+            <text class="venn-title venn-title--int" x="200" y="336" text-anchor="middle">Situational Spatial</text>
+            <text class="venn-title venn-title--int" x="200" y="354" text-anchor="middle">Intelligence</text>
+            <text class="venn-sub" x="200" y="374" text-anchor="middle">Context AI · Adaptive UI</text>
+            <text class="venn-venues" x="200" y="400" text-anchor="middle">[CHI ’27, CHI ’26]</text>
+            <text class="venn-venues" x="200" y="417" text-anchor="middle">[IJHCI ’25]</text>
+
+            <!-- Bottom-Right Solo: Everyday & Deployable XR -->
+            <text class="venn-title venn-title--xr" x="560" y="336" text-anchor="middle">Everyday &amp;</text>
+            <text class="venn-title venn-title--xr" x="560" y="354" text-anchor="middle">Deployable XR</text>
+            <text class="venn-sub" x="560" y="374" text-anchor="middle">Smart Glasses · Resilient XR</text>
+            <text class="venn-venues" x="560" y="400" text-anchor="middle">[UbiComp ’26, IEEE VR ’26]</text>
+            <text class="venn-venues" x="560" y="417" text-anchor="middle">[ACM MM ’24, IEEE VR ’20]</text>
+
+            <!-- Pairwise Intersection: Augmentation ∩ Spatial Intelligence -->
+            <text class="venn-venues venn-venues--inter" x="274" y="222" text-anchor="middle">[SUI ’25, ISS ’24]</text>
+            <text class="venn-venues venn-venues--inter" x="274" y="238" text-anchor="middle">[C&amp;G ’24, SUI ’23]</text>
+
+            <!-- Pairwise Intersection: Augmentation ∩ Everyday XR -->
+            <text class="venn-venues venn-venues--inter" x="486" y="222" text-anchor="middle">[TVCG ’26, UbiComp ’26]</text>
+            <text class="venn-venues venn-venues--inter" x="486" y="238" text-anchor="middle">[ISMAR ’20]</text>
+
+            <!-- Pairwise Intersection: Spatial Intelligence ∩ Everyday XR -->
+            <text class="venn-venues venn-venues--inter" x="380" y="372" text-anchor="middle">[ISMAR ’25]</text>
+            <text class="venn-venues venn-venues--inter" x="380" y="388" text-anchor="middle">[VR ’26, CHI ’26]</text>
+
+            <!-- Center Triple Convergence with official SiR logo -->
+            <image href="/assets/logos/favicon-mark.png" x="361" y="246" width="38" height="38" preserveAspectRatio="xMidYMid meet" />
+            <text class="venn-center" x="380" y="300" text-anchor="middle">S<tspan class="venn-center-i">i</tspan>R@HKU</text>
+          </svg>
+          <figcaption class="venn-caption">Representative publications mapped across our three intersecting research pillars.</figcaption>
+        </figure>
+
+        <div class="directions">
+          <div class="direction">
+            <h3>Human Augmentation</h3>
+            <p>Expressive interaction techniques, embodied AI, telexistence, and wearable interfaces that seamlessly extend human perception and agency.</p>
+          </div>
+          <div class="direction">
+            <h3>Situational Spatial Intelligence</h3>
+            <p>Context-aware multimodal AI and negotiable adaptive interfaces that sense place, geometry, and user intent in real time.</p>
+          </div>
+          <div class="direction">
+            <h3>Everyday &amp; Deployable XR</h3>
+            <p>Resilient smart-glasses and cross-device XR systems engineered for dynamic, uncontrolled everyday environments.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="publications">
+        <div class="section-bar">
+          <h2>Selected Works</h2>
+          <span class="section-bar__aside"><sup>*</sup> equal contribution · <sup>†</sup> corresponding author</span>
+        </div>
+
+        <div class="filter-line">
+          <div class="filter-links" role="group" aria-label="Filter selected works">
+            <button type="button" class="filter-link" data-pub-filter="all" aria-pressed="true">All (10)</button>
+            <button type="button" class="filter-link" data-pub-filter="award" aria-pressed="false">Awards &amp; Honours (6)</button>
+            <button type="button" class="filter-link" data-pub-filter="lead" aria-pressed="false">First / Senior Author (8)</button>
+          </div>
+          <p class="pub-count" data-pub-count role="status" aria-live="polite">10 selected works</p>
+        </div>
+
+        <ol class="pub-list">
+          <li class="pub-row" data-pub-tags="lead">
+            <div class="pub-venue">CHI ’27<span>Full Paper</span></div>
+            <div>
+              <h3 class="pub-title">Context-as-Interface: Making Context a Shared and Negotiable State in Human–AI Collaboration</h3>
+              <p class="pub-authors">Jian Luo, Shuhan Chen, Tiange Zhou, <span class="me">Xiang Li</span></p>
+            </div>
+          </li>
+
+          <li class="pub-row" data-pub-tags="lead">
+            <div class="pub-venue">CHI ’26<span>Full Paper</span></div>
+            <div>
+              <h3 class="pub-title">How Do We Evaluate Experiences in Immersive Environments?</h3>
+              <p class="pub-authors"><span class="me">Xiang Li</span>, Wei He, Per Ola Kristensson</p>
+              <div class="pub-meta-line">
+                <span class="pub-links">
+                  <a href="https://doi.org/10.1145/3772318.3790724" target="_blank" rel="noreferrer">[DOI]</a>
+                </span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-row" data-pub-tags="award lead">
+            <div class="pub-venue">IEEE TVCG ’26<span>IEEE VR ’26</span></div>
+            <div>
+              <h3 class="pub-title">Evaluating the Usability of Microgestures for Text Editing Tasks in Virtual Reality (microGEXT)</h3>
+              <p class="pub-authors"><span class="me">Xiang Li</span>, Wei He, Per Ola Kristensson</p>
+              <div class="pub-meta-line">
+                <span class="pub-links">
+                  <a href="https://ieeexplore.ieee.org/document/11298562" target="_blank" rel="noreferrer">[DOI]</a>
+                  <a href="https://www.repository.cam.ac.uk/items/9874dac1-205d-4d46-8ea4-18a8d37ee351" target="_blank" rel="noreferrer">[Code]</a>
+                  <a href="https://www.repository.cam.ac.uk/items/97e843cd-76c8-4199-be2c-f9d7ae9530dd" target="_blank" rel="noreferrer">[Dataset]</a>
+                </span>
+                <span class="award-note">UKRI Innovate UK Immersive Tech Award 2025 ★</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-row" data-pub-tags="lead">
+            <div class="pub-venue">IEEE TVCG ’26<span>IEEE VR ’26</span></div>
+            <div>
+              <h3 class="pub-title">LocoScooter: Designing a Stationary Scooter-Based Locomotion System for Navigation in Virtual Reality</h3>
+              <p class="pub-authors">Wei He<sup>*</sup>, <span class="me">Xiang Li</span><sup>*</sup>, Per Ola Kristensson, Ge Lin Kan</p>
+            </div>
+          </li>
+
+          <li class="pub-row" data-pub-tags="award lead">
+            <div class="pub-venue">IEEE TVCG ’25<span>ISMAR ’25</span></div>
+            <div>
+              <h3 class="pub-title">Handows: A Palm-Based Interactive Multi-Window Management System in Virtual Reality</h3>
+              <p class="pub-authors">Jin-Du Wang, Ke Zhou, Haoyu Ren, Per Ola Kristensson, <span class="me">Xiang Li</span><sup>†</sup></p>
+              <div class="pub-meta-line">
+                <span class="pub-links">
+                  <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11189880" target="_blank" rel="noreferrer">[DOI]</a>
+                </span>
+                <span class="award-note">IEEE ISMAR 2025 Best Paper Honourable Mention ★</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-row" data-pub-tags="award lead">
+            <div class="pub-venue">ACM SUI ’25<span>Full Paper</span></div>
+            <div>
+              <h3 class="pub-title">Bend It, Aim It, Tap It: Designing an On-Body Disambiguation Mechanism for Curve Selection in Mixed Reality</h3>
+              <p class="pub-authors"><span class="me">Xiang Li</span>, Per Ola Kristensson</p>
+              <div class="pub-meta-line">
+                <span class="award-note">Cambridge Delegate · SIYSS 2025 (Nobel Week) ★</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-row" data-pub-tags="award lead">
+            <div class="pub-venue">IJHCI ’25<span>Survey</span></div>
+            <div>
+              <h3 class="pub-title">Grand Challenges in Immersive Technologies for Cultural Heritage</h3>
+              <p class="pub-authors">Hanbing Wang, Junyan Du, Yue Li, Lie Zhang, <span class="me">Xiang Li</span><sup>†</sup></p>
+              <div class="pub-meta-line">
+                <span class="pub-links">
+                  <a href="https://doi.org/10.1080/10447318.2025.2475996" target="_blank" rel="noreferrer">[DOI]</a>
+                </span>
+                <span class="award-note">Web of Science Highly Cited Paper (ESI Top 1%) ★</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-row" data-pub-tags="lead">
+            <div class="pub-venue">PACM HCI ’24<span>ACM ISS ’24</span></div>
+            <div>
+              <h3 class="pub-title">Investigating Creation Perspectives and Icon Placement Preferences for On-Body Menus in Virtual Reality</h3>
+              <p class="pub-authors"><span class="me">Xiang Li</span>, Wei He, Shan Jin, Jan Gugenheimer, Pan Hui, Hai-Ning Liang, Per Ola Kristensson</p>
+              <div class="pub-meta-line">
+                <span class="pub-links">
+                  <a href="https://doi.org/10.1145/3698136" target="_blank" rel="noreferrer">[DOI]</a>
+                </span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-row" data-pub-tags="award">
+            <div class="pub-venue">CHI PLAY ’23<span>PACM HCI</span></div>
+            <div>
+              <h3 class="pub-title">Auto-Paízo Games: Towards Understanding the Design of Games That Aim to Unify a Player’s Physical Body and the Virtual World</h3>
+              <p class="pub-authors">Rakesh Patibanda, Chris Hill, Aryan Saini, <span class="me">Xiang Li</span>, Yuzheng Chen, Andrii Matviienko, Jarrod Knibbe, Elise van den Hoven, Florian “Floyd” Mueller</p>
+              <div class="pub-meta-line">
+                <span class="pub-links">
+                  <a href="https://doi.org/10.1145/3611054" target="_blank" rel="noreferrer">[DOI]</a>
+                </span>
+                <span class="award-note">Best Interactivity Audience Award ★</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-row" data-pub-tags="award">
+            <div class="pub-venue">IEEE VR ’20<span>Full Paper</span></div>
+            <div>
+              <h3 class="pub-title">Exploring Visual Techniques for Boundary Awareness During Interaction in Augmented Reality Head-Mounted Displays</h3>
+              <p class="pub-authors">Wenge Xu, Hai-Ning Liang, Yuzheng Chen, <span class="me">Xiang Li</span>, Kangyou Yu</p>
+              <div class="pub-meta-line">
+                <span class="pub-links">
+                  <a href="https://ieeexplore.ieee.org/abstract/document/9089517" target="_blank" rel="noreferrer">[DOI]</a>
+                </span>
+                <span class="award-note">Best Conference Paper Nomination ★</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <p class="pub-footnote">For the complete bibliography, see <a href="https://www.situated-reality.org/publications.html" target="_blank" rel="noreferrer"><span class="sir-mark">S<span class="sir-i">i</span>R</span>@HKU Publications ↗</a> or <a href="https://scholar.google.com/citations?user=HDQU65AAAAAJ&hl=en" target="_blank" rel="noreferrer">Google Scholar ↗</a>.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-poem"><strong>像风也像片云。</strong> As free as the wind, as carefree as a cloud.</p>
+        <div class="footer-links">
+          <span>© 2026 Xiang Li</span>
+          <a href="https://www.situated-reality.org/" target="_blank" rel="noreferrer"><span class="sir-mark">S<span class="sir-i">i</span>R</span>@HKU</a>
+          <a href="https://www.situated-reality.org/publications.html" target="_blank" rel="noreferrer">Publications</a>
+          <a href="https://www.situated-reality.org/join-us" target="_blank" rel="noreferrer">Join Us</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/main.js"></script>
+</body>
+</html>

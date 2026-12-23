@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light dark">
+  <title>Xiang Li (李想) — HCI &amp; XR Researcher · HKU</title>
+  <meta name="description" content="Xiang Li (李想) is a Tenure-Track Assistant Professor in Human-Computer Interaction and Extended Reality at The University of Hong Kong (DASE) and Director of the Situated Reality Lab (SiR@HKU).">
+  <link rel="canonical" href="https://www.xiang-li.phd/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Xiang Li (李想) — Assistant Professor, HKU">
+  <meta property="og:description" content="Human–Computer Interaction, Extended Reality, Spatial Intelligence, and Human Augmentation. Director of the Situated Reality Lab (SiR@HKU).">
+  <meta property="og:url" content="https://www.xiang-li.phd/">
+  <meta property="og:image" content="https://www.xiang-li.phd/assets/xiang.webp">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>(()=>{let s=null;try{s=localStorage.getItem('xl-theme')}catch(e){}const t=(s==='dark'||s==='light')?s:'light';document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==='dark'?'#0c141c':'#ffffff';})();</script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <canvas id="spatial-lines" aria-hidden="true"></canvas>
+
+  <div class="site-layer">
+    <a class="skip-link" href="#about">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Xiang Li home">
+          <span class="brand__en">Xiang Li</span>
+          <span class="brand__zh">李想</span>
+        </a>
+
+        <div class="header-right">
+          <nav class="top-nav" data-top-nav aria-label="Primary">
+            <a href="/" aria-current="page">About</a>
+            <a href="/research/">Research</a>
+            <a href="/experience/">Experience</a>
+            <a href="/service/">Service</a>
+            <a href="/readings/">Readings</a>
+            <a class="nav-lab" href="https://www.situated-reality.org/" target="_blank" rel="noreferrer"><img class="sir-nav-icon" src="/assets/logos/favicon-mark.png" alt="" aria-hidden="true"><span><span class="sir-mark">S<span class="sir-i">i</span>R</span>@HKU ↗</span></a>
+          </nav>
+
+          <div class="header-actions">
+            <button type="button" class="quiet-btn" data-theme-toggle aria-label="Switch color theme" title="Dark mode">☾</button>
+            <button type="button" class="quiet-btn nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Open navigation">☰</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Bio & Portrait -->
+      <section class="hero" id="about">
+        <h1 class="hero-statement">I design and build <em>situated, intelligent</em> interfaces that bridge human capability and the physical world.</h1>
+
+        <div class="intro-grid">
+          <div class="bio">
+            <p>I am a Tenure-Track <strong>Assistant Professor</strong> in Human–Computer Interaction (HCI) and Extended Reality (XR) in the <a href="https://www.dase.hku.hk/" target="_blank" rel="noreferrer">Department of Data and Systems Engineering (DASE)</a> at <a class="hl-orange" href="https://www.hku.hk/" target="_blank" rel="noreferrer">The University of Hong Kong (HKU)</a>, where I direct the <a href="https://www.situated-reality.org/" target="_blank" rel="noreferrer"><img class="inline-sir-icon" src="/assets/logos/favicon-mark.png" alt="" aria-hidden="true"><strong>Situated Reality Lab (<span class="sir-mark">S<span class="sir-i">i</span>R</span>@HKU)</strong></a>.</p>
+            <p>I received my <strong>PhD in Engineering</strong> from the Intelligent Interactive Systems Group (<a href="https://www.eng.cam.ac.uk/" target="_blank" rel="noreferrer">CUED</a>) at the <span class="hl-orange">University of Cambridge</span>, supervised by <a class="mentor-link" href="https://pokristensson.com/" target="_blank" rel="noreferrer">Per Ola Kristensson</a>. At Cambridge, I was affiliated with the <a href="https://www.eng.cam.ac.uk/research/academic-divisions/information-engineering/research-groups/machine-intelligence-laboratory" target="_blank" rel="noreferrer">Machine Intelligence Laboratory</a>, the <a href="https://www-edc.eng.cam.ac.uk/" target="_blank" rel="noreferrer">Engineering Design Centre</a>, and served as a Student Fellow at the <a href="https://lcfi.ac.uk/" target="_blank" rel="noreferrer">Leverhulme Centre for the Future of Intelligence (LCFI)</a>.</p>
+            <p>Previously, I was a Research Scientist Intern at <a href="https://www.sonycsl.co.jp/kyoto/" target="_blank" rel="noreferrer">Sony CSL–Kyoto</a> and Guest Researcher at <span class="hl-orange">The University of Tokyo</span> with <a class="mentor-link" href="https://lab.rekimoto.org/members/rekimoto/" target="_blank" rel="noreferrer">Jun Rekimoto</a>, a Visiting PhD Researcher at <span class="hl-orange">HKUST(GZ)</span> with <a class="mentor-link" href="https://panhui.people.ust.hk/index.html" target="_blank" rel="noreferrer">Pan Hui</a>, and worked with <a class="mentor-link" href="https://gugenheimer.com/" target="_blank" rel="noreferrer">Jan Gugenheimer</a> and <a class="mentor-link" href="https://www.davidlindlbauer.com/" target="_blank" rel="noreferrer">David Lindlbauer</a> (<span class="hl-orange">IP Paris &amp; CMU</span>), <a class="mentor-link" href="https://www.florianfloydmueller.com/" target="_blank" rel="noreferrer">Florian “Floyd” Mueller</a> (Exertion Games Lab, <span class="hl-orange">Monash University</span>), and <a class="mentor-link" href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=437" target="_blank" rel="noreferrer">Hai-Ning Liang</a> (<span class="hl-orange">XJTLU &amp; University of Liverpool</span>).</p>
+            <p>My work appears at ACM CHI, TOCHI, SUI, ISS, CHI PLAY, and IEEE TVCG, VR, ISMAR, receiving the 2025 <span class="hl-teal">UKRI Innovate UK</span> Immersive Tech Award for Technical Innovation, <span class="hl-teal">IEEE ISMAR 2025</span> Best Paper Honourable Mention, <span class="hl-teal">ACM CHI PLAY 2023</span> Best Interactivity Audience Award, and <span class="hl-teal">IEEE VR 2020</span> Best Conference Paper Nomination. In 2025, I represented Cambridge at the <a href="https://ungaforskare.se/siyss/" target="_blank" rel="noreferrer">Stockholm International Youth Science Seminar (<span class="hl-teal">SIYSS</span>)</a> during Nobel Week.</p>
+
+            <div class="link-row" aria-label="Links and contact">
+              <a href="https://scholar.google.com/citations?user=HDQU65AAAAAJ&hl=en" target="_blank" rel="noreferrer">
+                <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z"/></svg>
+                <span>Google Scholar</span>
+              </a>
+              <span class="sep">/</span>
+              <a href="https://twitter.com/XiangHCI" target="_blank" rel="noreferrer">
+                <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                <span>X</span>
+              </a>
+              <span class="sep">/</span>
+              <a href="https://www.linkedin.com/in/xiang-li-b96457166/" target="_blank" rel="noreferrer">
+                <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <span class="sep">/</span>
+              <a href="mailto:xianghci@hku.hk">
+                <svg class="social-icon social-icon--stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                <span>Contact me</span>
+              </a>
+            </div>
+
+            <aside class="recruit-note" aria-label="Prospective students and visitors">
+              <span class="recruit-note__kicker">Prospective students &amp; visitors</span>
+              <strong>2027 PhD main round is closed</strong>; exceptional <span class="hl-teal">HKU-PS applicants (clearing rounds), postdocs, RAs, and visiting students</span> are welcome. Please submit required materials via the appropriate form on our <a href="https://www.situated-reality.org/join-us" target="_blank" rel="noreferrer"><strong><span class="sir-mark">S<span class="sir-i">i</span>R</span>@HKU Join Us page ↗</strong></a> before emailing—I can only respond once the form is submitted.
+            </aside>
+          </div>
+
+          <figure class="portrait-col">
+            <div class="portrait-box" data-portrait-box data-mode="photo">
+              <img src="/assets/xiang.webp" alt="Portrait of Dr. Xiang Li" width="600" height="600" fetchpriority="high" decoding="async">
+              <img class="portrait-alt" src="/assets/xiang-cartoon.webp" alt="" aria-hidden="true" width="600" height="600" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="portrait-caption">
+              <div class="portrait-caption__head">
+                <span class="pron">[see-AHN lee / SiAN li:]</span>
+              </div>
+
+              <address class="office-address">
+                <strong>Room HW827-B</strong><br>
+                Haking Wong Building<br>
+                The University of Hong Kong<br>
+                Pokfulam Road, Hong Kong
+              </address>
+
+              <a class="thesis-card" href="https://doi.org/10.17863/CAM.131640" target="_blank" rel="noreferrer">
+                <span class="thesis-card__kicker">PhD Thesis · Cambridge 2026</span>
+                <span class="thesis-card__title">Towards Body-Centric Gestural Interaction in Virtual Reality</span>
+                <span class="thesis-card__meta">Open Access via Apollo ↗</span>
+              </a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <hr class="rule-divider">
+
+      <!-- News (Recent 6 Months: Jul – Dec 2026) -->
+      <section class="content-section" id="news">
+        <div class="section-bar">
+          <h2>News</h2>
+          <span class="section-bar__aside">Jul – Dec 2026</span>
+        </div>
+
+        <ul class="news-list">
+          <li><time datetime="2026-12">12 / 2026</time><div class="news-text">Accepted invitations to serve on the Program Committee for <span class="hl-teal">ACM DIS 2027</span>, <span class="hl-teal">ACM AHs 2027</span>, <span class="hl-teal">ACM IMX 2027</span>, and <span class="hl-teal">IEEE VR 2027</span>—what a busy 2027!</div></li>
+          <li><time datetime="2026-12">12 / 2026</time><div class="news-text">Congratulations to <span class="sir-mark">S<span class="sir-i">i</span>R</span>@HKU RA <a href="https://jianluo-hkust.github.io/academic-homepage-v1/" target="_blank" rel="noreferrer"><strong>Jian Luo</strong></a> on our <span class="hl-teal">ACM CHI ’27</span> paper <em>“Context-as-Interface: Making Context a Shared and Negotiable State in Human–AI Collaboration”</em>.</div></li>
+          <li><time datetime="2026-11">11 / 2026</time><div class="news-text">Delivered an <strong>invited keynote</strong>, <em>“Beyond the Interface: Towards Situated Human–AI Interaction”</em>, at the Xihua Lecture Series in Chengdu.</div></li>
+          <li><time datetime="2026-11">11 / 2026</time><div class="news-text">Hosted <a class="mentor-link" href="https://pokristensson.com/" target="_blank" rel="noreferrer">Prof. Per Ola Kristensson</a> (University of Cambridge) at HKU for an EdgeTalk &amp; GBA Horizons seminar on <em>“Using AI to amplify humans”</em>.</div></li>
+          <li><time datetime="2026-10">10 / 2026</time><div class="news-text">Co-organised the first <a href="https://sites.google.com/view/everyday-xr/home" target="_blank" rel="noreferrer"><strong>EverydayXR Workshop</strong></a> at <span class="hl-teal">ACM UbiComp/ISWC 2026</span> in Shanghai, and gave invited talks at ShanghaiTech University and City University of Hong Kong.</div></li>
+          <li><time datetime="2026-09">09 / 2026</time><div class="news-text">Serving as <strong>Web &amp; Publicity Co-Chair</strong> for <span class="hl-teal">ACM ISS 2027</span>.</div></li>
+          <li><time datetime="2026-08">08 / 2026</time><div class="news-text">Started my Assistant Professorship in <a href="https://www.dase.hku.hk/" target="_blank" rel="noreferrer">DASE</a> at <a class="hl-orange" href="https://www.hku.hk/" target="_blank" rel="noreferrer">The University of Hong Kong</a> and founded the <a href="https://www.situated-reality.org/" target="_blank" rel="noreferrer"><strong>Situated Reality Lab (<span class="sir-mark">S<span class="sir-i">i</span>R</span>@HKU)</strong></a>.</div></li>
+          <li><time datetime="2026-07">07 / 2026</time><div class="news-text">Officially <strong>Dr. Xiang Li</strong>. My <a href="https://doi.org/10.17863/CAM.131640" target="_blank" rel="noreferrer">PhD thesis</a> is available open access via Cambridge Apollo.</div></li>
+        </ul>
+
+        <details class="news-archive">
+          <summary>Earlier updates (2021 – May 2026)</summary>
+          <div class="news-archive__body">
+            <h3 class="archive-yr">Earlier 2026</h3>
+            <ul class="news-list">
+              <li><time datetime="2026-05">05 / 2026</time><div class="news-text">Passed my <strong>PhD viva</strong> with minor corrections. Deep thanks to supervisor Per Ola Kristensson and examiners Thomas Bohné and Pablo César.</div></li>
+              <li><time datetime="2026-04">04 / 2026</time><div class="news-text">Submitted PhD thesis and presented two full papers and a poster (plus chaired a session) at <strong>ACM CHI 2026</strong> in Barcelona.</div></li>
+              <li><time datetime="2026-03">03 / 2026</time><div class="news-text">Presented our IEEE TVCG papers at <strong>IEEE VR 2026</strong> in Daegu, Korea.</div></li>
+              <li><time datetime="2026-02">02 / 2026</time><div class="news-text">Serving as <strong>Meet-Up Co-Chair</strong> for ACM CHI 2027.</div></li>
+              <li><time datetime="2026-01">01 / 2026</time><div class="news-text">Two ACM CHI 2026 full papers accepted; gave an invited talk at Singapore Management University.</div></li>
+            </ul>
+
+            <h3 class="archive-yr">2025</h3>
+            <ul class="news-list">
+              <li><time datetime="2025-12">12 / 2025</time><div class="news-text">Joined <a href="https://www.sonycsl.co.jp/kyoto/" target="_blank" rel="noreferrer">Sony CSL, Kyoto</a> as Research Scientist Intern and <a href="https://lab.rekimoto.org/" target="_blank" rel="noreferrer">Rekimoto Lab</a> (UTokyo) as Guest Researcher; <em>microGEXT</em> &amp; <em>LocoScooter</em> accepted in IEEE TVCG (with IEEE VR 2026).</div></li>
+              <li><time datetime="2025-11">11 / 2025</time><div class="news-text">Invited talks at HKU, Eastern Institute of Technology, CUHK-Shenzhen, CityU (Dongguan), and BhamXR (University of Birmingham).</div></li>
+              <li><time datetime="2025-10">10 / 2025</time><div class="news-text"><em>Handows</em> received <strong>Best Paper Honourable Mention</strong> at IEEE ISMAR 2025.</div></li>
+              <li><time datetime="2025-08">08 / 2025</time><div class="news-text">Papers accepted to ACM SUI 2025 and IEEE TVCG (ISMAR 2025); research talk at HKUST(GZ).</div></li>
+              <li><time datetime="2025-07">07 / 2025</time><div class="news-text">Selected as Young Scientist representing Cambridge University at <a href="https://ungaforskare.se/siyss/" target="_blank" rel="noreferrer">SIYSS 2025</a> during Nobel Week in Stockholm.</div></li>
+              <li><time datetime="2025-06">06 / 2025</time><div class="news-text">Awarded the <strong>UKRI Innovate UK Immersive Tech Award 2025</strong> for Technical Innovation (<a href="https://iuk.immersivetechnetwork.org/news/winners-celebrated-at-the-buzzing-innovate-uk-immersive-tech-awards-2025/" target="_blank" rel="noreferrer">Official</a> · <a href="https://www.robinson.cam.ac.uk/news/robinson-student-awarded-innovate-uk-immersive-tech-award-technical-innovation" target="_blank" rel="noreferrer">Robinson College</a>).</div></li>
+              <li><time datetime="2025-04">04 / 2025</time><div class="news-text">Technical Program Chair Assistant for ACM CHI 2026 and TPC member for IEEE ISEMV 2025 (with ICCV 2025).</div></li>
+              <li><time datetime="2025-03">03 / 2025</time><div class="news-text">Won IET International Travel Award for ACM CHI 2025; presented Doctoral Consortium paper at IEEE VR 2025 in France.</div></li>
+              <li><time datetime="2025-02">02 / 2025</time><div class="news-text">Survey paper on Grand Challenges in Immersive Technologies for Cultural Heritage accepted by IJHCI.</div></li>
+              <li><time datetime="2025-01">01 / 2025</time><div class="news-text">Associate Chair for ACM IMX 2025 (Full Papers) and ACM CHI 2025 (LBW).</div></li>
+            </ul>
+
+            <h3 class="archive-yr">2024</h3>
+            <ul class="news-list">
+              <li><time datetime="2024-11">11 / 2024</time><div class="news-text">Research talks at UM-SJTU Joint Institute, CUHK-Shenzhen, and Nanjing University of Science and Technology.</div></li>
+              <li><time datetime="2024-10">10 / 2024</time><div class="news-text">Extended ACM SUI 2023 paper (<em>Swarm Manipulation</em>) accepted to <em>Computers &amp; Graphics</em>.</div></li>
+              <li><time datetime="2024-07">07 / 2024</time><div class="news-text"><em>On-Body Menus</em> accepted to PACM HCI (ACM ISS 2024).</div></li>
+              <li><time datetime="2024-06">06 / 2024</time><div class="news-text">Attended Dagstuhl Seminar 24232 on <em>“Designing Computers’ Control Over Our Bodies”</em> in Germany.</div></li>
+              <li><time datetime="2024-04">04 / 2024</time><div class="news-text">Mentee Yuzheng Chen joined Lancaster University (with Prof. Hans Gellersen).</div></li>
+              <li><time datetime="2024-01">01 / 2024</time><div class="news-text">Social Media Co-Chair for ACM CHI PLAY 2024.</div></li>
+            </ul>
+
+            <h3 class="archive-yr">2021 – 2023</h3>
+            <ul class="news-list">
+              <li><time datetime="2023-08">08 / 2023</time><div class="news-text"><em>Swarm Manipulation</em> accepted at ACM SUI 2023.</div></li>
+              <li><time datetime="2023-07">07 / 2023</time><div class="news-text">Two PACM HCI (CHI PLAY 2023) papers accepted; <em>Auto-Paízo Games</em> won Best Interactivity Audience Award.</div></li>
+              <li><time datetime="2023-04">04 / 2023</time><div class="news-text">Social Communications Co-Chair for ACM CHI 2024; mentee Xiaohang Tang joined Virginia Tech (PhD with Prof. Yan Chen).</div></li>
+              <li><time datetime="2022-11">11 / 2022</time><div class="news-text">ACM TOCHI paper accepted; article published in <em>ACM Interactions</em> for SIGCHI’s 40th anniversary.</div></li>
+              <li><time datetime="2022-10">10 / 2022</time><div class="news-text">Started PhD at the University of Cambridge and joined LCFI as a Student Fellow.</div></li>
+              <li><time datetime="2021-12">12 / 2021</time><div class="news-text">Online Participation Chair for ACM DIS 2022.</div></li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <!-- Research Brief -->
+      <section class="content-section" id="research-brief">
+        <div class="section-bar">
+          <h2>Research Brief</h2>
+          <span class="section-bar__aside"><a href="/research/">Selected works →</a></span>
+        </div>
+
+        <div class="directions">
+          <div class="direction">
+            <h3>Human Augmentation</h3>
+            <p>Expressive interaction techniques, embodied AI, telexistence, and wearable interfaces that seamlessly extend human perception and agency.</p>
+          </div>
+          <div class="direction">
+            <h3>Situational Spatial Intelligence</h3>
+            <p>Context-aware multimodal AI and negotiable adaptive interfaces that sense place, geometry, and user intent in real time.</p>
+          </div>
+          <div class="direction">
+            <h3>Everyday &amp; Deployable XR</h3>
+            <p>Resilient smart-glasses and cross-device XR systems engineered for dynamic, uncontrolled everyday environments.</p>
+          </div>
+        </div>
+
+        <div class="sub-actions">
+          <a href="/research/">Browse selected works →</a>
+          <a href="https://www.situated-reality.org/publications.html" target="_blank" rel="noreferrer">Complete <span class="sir-mark">S<span class="sir-i">i</span>R</span>@HKU publications ↗</a>
+        </div>
+      </section>
+
+      <!-- Main Services -->
+      <section class="content-section" id="main-services">
+        <div class="section-bar">
+          <h2>Main Services</h2>
+          <span class="section-bar__aside"><a href="/service/">All honours, service &amp; talks →</a></span>
+        </div>
+
+        <div class="rail-group">
+          <div class="rail-row">
+            <div class="rail-key">2027</div>
+            <div class="rail-val">
+              <ul class="line-list">
+                <li>
+                  <span class="venue-slot"><img class="venue-logo venue-logo--chi" src="/assets/logos/chi2027-logo.svg" data-light-src="/assets/logos/chi2027-logo.svg" data-dark-src="/assets/logos/chi2027-logo-dark.svg" alt="ACM CHI 2027"></span>
+                  <span><strong>ACM CHI ’27</strong> <span class="role-muted">— Meet-Ups Co-Chair</span></span>
+                </li>
+                <li>
+                  <span class="venue-slot"><img class="venue-logo" src="/assets/logos/venues/iss2027.png" alt="ACM ISS 2027"></span>
+                  <span><strong>ACM ISS ’27</strong> <span class="role-muted">— Web &amp; Publicity Co-Chair</span></span>
+                </li>
+                <li>
+                  <span class="venue-slot"><img class="venue-logo logo-invert-dark" src="/assets/logos/venues/dis2027.png" alt="ACM DIS 2027"></span>
+                  <span><strong>ACM DIS ’27</strong> <span class="role-muted">— Program Committee (Full Paper)</span></span>
+                </li>
+                <li>
+                  <span class="venue-slot"><img class="venue-logo" src="/assets/logos/venues/ahs2027.jpg" alt="ACM AHs 2027"></span>
+                  <span><strong>ACM AHs ’27</strong> <span class="role-muted">— Program Committee (Full Paper)</span></span>
+                </li>
+                <li>
+                  <span class="venue-slot"><img class="venue-logo logo-pill-dark" src="/assets/logos/venues/imx2027.jpg" alt="ACM IMX 2027"></span>
+                  <span><strong>ACM IMX ’27</strong> <span class="role-muted">— Program Committee (Full Paper)</span></span>
+                </li>
+                <li>
+                  <span class="venue-slot"><img class="venue-logo logo-pill-dark" src="/assets/logos/venues/ieeevr2027_banner.png" alt="IEEE VR 2027"></span>
+                  <span><strong>IEEE VR ’27</strong> <span class="role-muted">— Program Committee (Full Paper)</span></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="rail-row">
+            <div class="rail-key">2026</div>
+            <div class="rail-val">
+              <ul class="line-list">
+                <li>
+                  <span class="venue-slot"><img class="venue-logo" src="/assets/logos/venues/chi2026.png" alt="ACM CHI 2026"></span>
+                  <span><strong>ACM CHI ’26</strong> <span class="role-muted">— Assistant to Technical Program Chairs</span></span>
+                </li>
+                <li>
+                  <span class="venue-slot"><img class="venue-logo" src="/assets/logos/ubicomp2026-logo.png" data-light-src="/assets/logos/ubicomp2026-logo.png" data-dark-src="/assets/logos/ubicomp2026-logo-dark.png" alt="ACM UbiComp 2026"></span>
+                  <span><strong>ACM UbiComp ’26</strong> <span class="role-muted">— EverydayXR Workshop Co-Organiser</span></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="rail-row">
+            <div class="rail-key">2022 – 2024</div>
+            <div class="rail-val">
+              <ul class="line-list">
+                <li>
+                  <span class="venue-slot"><img class="venue-logo logo-pill-dark" src="/assets/logos/venues/chi2024-mark.svg" alt="ACM CHI 2024"></span>
+                  <span><strong>ACM CHI ’24</strong> <span class="role-muted">— Social Communications Co-Chair</span></span>
+                </li>
+                <li>
+                  <span class="venue-slot"><img class="venue-logo logo-pill-dark" src="/assets/logos/venues/chiplay2024.png" alt="ACM CHI PLAY 2024"></span>
+                  <span><strong>ACM CHI PLAY ’23 &amp; ’24</strong> <span class="role-muted">— Social Media Co-Chair</span></span>
+                </li>
+                <li>
+                  <span class="venue-slot"><img class="venue-logo logo-pill-dark" src="/assets/logos/venues/chi2023-mark.svg" alt="ACM CHI 2023"></span>
+                  <span><strong>ACM CHI ’23</strong> <span class="role-muted">— “Pick-A-Brain” SV Lunch Organizer</span></span>
+                </li>
+                <li>
+                  <span class="venue-slot"><img class="venue-logo venue-logo--sigchi logo-pill-dark" src="/assets/logos/official/sigchi.svg" alt="ACM DIS 2022"></span>
+                  <span><strong>ACM DIS ’22</strong> <span class="role-muted">— Online Participation Co-Chair</span></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Marginalia (For Fun) -->
+      <section class="content-section" id="marginalia">
+        <div class="section-bar">
+          <h2>Marginalia 😜</h2>
+          <span class="section-bar__aside">For fun</span>
+        </div>
+
+        <div class="rail-group">
+          <div class="rail-row">
+            <div class="rail-key">Nobel Week</div>
+            <div class="rail-val">
+              <div class="row-brand">
+                <p class="rail-val__sub" style="margin:0;color:var(--ink-body);">Invited to attend the <strong>2025 Nobel Prize Reception and Ceremony</strong> in Stockholm as Cambridge’s <a href="https://ungaforskare.se/siyss/" target="_blank" rel="noreferrer">SIYSS</a> delegate.</p>
+                <div class="logo-pair">
+                  <img class="inst-logo logo-pill-dark" style="height:20px;" src="/assets/logos/venues/siyss-mark.png" alt="SIYSS">
+                  <img class="inst-logo logo-pill-dark" style="height:18px;" src="/assets/logos/awards/unga-forskare.png" alt="Unga Forskare">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="rail-row">
+            <div class="rail-key">Lineage</div>
+            <div class="rail-val">My PhD supervisor’s postdoctoral advisor’s PhD supervisor, <strong>John Hopfield</strong>, received the 2024 Nobel Prize in Physics (<a href="https://pokristensson.com/academicgenealogy.html" target="_blank" rel="noreferrer">academic genealogy</a>).</div>
+          </div>
+          <div class="rail-row">
+            <div class="rail-key">Erdős Number</div>
+            <div class="rail-val"><strong>4</strong> — Paul Erdős ↔ Robert J. McEliece ↔ David J. C. MacKay ↔ Per Ola Kristensson ↔ Xiang Li (<a href="https://en.wikipedia.org/wiki/Erd%C5%91s_number" target="_blank" rel="noreferrer">about</a>).</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subtle Affiliation Logos -->
+      <div class="brand-strip" aria-label="Affiliations">
+        <a href="https://www.hku.hk/" target="_blank" rel="noreferrer" aria-label="The University of Hong Kong"><img src="/assets/logos/hku-logo.png" data-light-src="/assets/logos/hku-logo.png" data-dark-src="/assets/logos/hku-logo-dark.png" alt="The University of Hong Kong"></a>
+        <a href="https://www.dase.hku.hk/" target="_blank" rel="noreferrer" aria-label="Department of Data and Systems Engineering, HKU"><img src="/assets/logos/dase-logo.png" data-light-src="/assets/logos/dase-logo.png" data-dark-src="/assets/logos/dase-logo-dark.png" alt="DASE, HKU"></a>
+        <a href="https://www.situated-reality.org/" target="_blank" rel="noreferrer" aria-label="Situated Reality Lab (SiR@HKU)"><img class="brand-strip__sir" src="/assets/logos/sir-full.png" data-light-src="/assets/logos/sir-full.png" data-dark-src="/assets/logos/sir-full-white.png" alt="Situated Reality Lab (SiR@HKU)"></a>
+        <a href="https://www.cam.ac.uk/" target="_blank" rel="noreferrer" aria-label="University of Cambridge"><img src="/assets/logos/cambridge-logo.webp" data-light-src="/assets/logos/cambridge-logo.webp" data-dark-src="/assets/logos/cambridge-logo-dark.png" alt="University of Cambridge"></a>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-poem"><strong>像风也像片云。</strong> As free as the wind, as carefree as a cloud.</p>
+        <div class="footer-links">
+          <span>© 2026 Xiang Li</span>
+          <a href="https://www.situated-reality.org/" target="_blank" rel="noreferrer"><span class="sir-mark">S<span class="sir-i">i</span>R</span>@HKU</a>
+          <a href="https://www.situated-reality.org/publications.html" target="_blank" rel="noreferrer">Publications</a>
+          <a href="https://www.situated-reality.org/join-us" target="_blank" rel="noreferrer">Join Us</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/main.js"></script>
+</body>
+</html>
