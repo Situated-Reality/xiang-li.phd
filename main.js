@@ -174,7 +174,7 @@
       const lineTeal = isDark ? 'rgba(43, 212, 200, 0.16)' : 'rgba(0, 143, 134, 0.11)';
       const lineOrange = isDark ? 'rgba(255, 156, 99, 0.24)' : 'rgba(230, 104, 50, 0.18)';
 
-      const marginW = Math.max(0, (width - 840) / 2);
+      const marginW = Math.max(0, (width - 980) / 2);
       const vx = width * 0.5 + state.x * 42;
       const vy = height * (0.28 + state.scroll * 0.22) + state.y * 28;
 

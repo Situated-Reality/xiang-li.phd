@@ -26,7 +26,7 @@
   --sans: Inter, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "PingFang SC", sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-  --measure: 840px;
+  --measure: 980px;
 }
 
 html[data-theme="dark"] {
@@ -392,7 +392,7 @@ a.hl-teal {
 
 .page-intro p {
   margin: 0;
-  max-width: 68ch;
+  max-width: 78ch;
   font-size: 14.8px;
   line-height: 1.68;
   color: var(--ink-body);
@@ -408,8 +408,8 @@ a.hl-teal {
 
 .hero-statement {
   margin: 0 0 40px;
-  max-width: 28ch;
-  font-size: clamp(1.75rem, 3vw, 2.22rem);
+  max-width: 34ch;
+  font-size: clamp(1.75rem, 3vw, 2.28rem);
   font-weight: 600;
   line-height: 1.24;
   letter-spacing: -0.028em;
@@ -424,8 +424,8 @@ a.hl-teal {
 
 .intro-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 244px;
-  gap: 44px;
+  grid-template-columns: minmax(0, 1fr) 264px;
+  gap: 52px;
   align-items: start;
 }
 
@@ -1401,7 +1401,7 @@ html[data-theme="dark"] .logo-pill-dark {
   flex-wrap: nowrap;
   align-items: center;
   justify-content: center;
-  gap: 20px 36px;
+  gap: 20px 44px;
   padding: 38px 0 8px;
 }
 
@@ -1430,6 +1430,77 @@ html[data-theme="dark"] .logo-pill-dark {
 
 .brand-strip img.brand-strip__sir {
   height: 39px;
+}
+
+/* Team & Alumni on /research/ */
+.member-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 28px;
+}
+
+.member-item {
+  font-size: 14.3px;
+  line-height: 1.52;
+  color: var(--ink-body);
+}
+
+.member-item strong,
+.member-item a {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.member-item a:hover {
+  color: var(--teal);
+}
+
+.member-item__meta {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.alumni-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.alumni-list li {
+  display: grid;
+  grid-template-columns: 126px minmax(0, 1fr);
+  gap: 24px;
+  align-items: baseline;
+  font-size: 14.3px;
+  line-height: 1.56;
+  color: var(--ink-body);
+}
+
+.alumni-list .yr {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.alumni-list strong,
+.alumni-list a {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.alumni-list a:hover {
+  color: var(--teal);
+}
+
+.alumni-list .dest {
+  color: var(--muted);
 }
 
 /* ==========================================================================
@@ -1596,6 +1667,16 @@ html[data-theme="dark"] .logo-pill-dark {
 
   .brand-strip img.brand-strip__sir {
     height: 31px;
+  }
+
+  .member-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .alumni-list li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
   }
 
   .hero {
